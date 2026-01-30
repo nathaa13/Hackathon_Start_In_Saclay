@@ -1,0 +1,70 @@
+# Requirements pour Symone AI Platform - Hackathon 2026
+
+# Core ML & Data Science
+pandas==2.2.1
+numpy==1.26.4
+scikit-learn==1.4.2
+scipy==1.13.0
+
+# ML Avancé
+xgboost==2.0.3
+joblib==1.4.0
+
+# LLM & AI
+langchain==0.1.20
+langchain-openai==0.1.7
+langchain-google-genai==1.0.3
+langchain-anthropic==0.1.11
+langchain-community==0.0.38
+langchain-core==0.1.52
+openai==1.30.1
+anthropic==0.25.7
+google-generativeai==0.5.4
+
+# Vector Stores
+chromadb==0.4.24
+faiss-cpu==1.8.0
+
+# Document Processing
+pypdf==4.2.0
+python-docx==1.1.0
+openpyxl==3.1.2
+pillow==10.3.0
+python-pptx==0.6.23
+
+# Web & API
+requests==2.31.0
+beautifulsoup4==4.12.3
+streamlit==1.34.0
+fastapi==0.111.0
+uvicorn==0.29.0
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.7.1
+python-dateutil==2.9.0
+pytz==2024.1
+
+# Visualization
+matplotlib==3.8.4
+seaborn==0.13.2
+plotly==5.21.0
+altair==5.3.0
+
+# NLP & Text
+tiktoken==0.7.0
+sentence-transformers==2.7.0
+
+# Optional (pour fonctionnalités avancées)
+# opencv-python==4.9.0.80  # Pour vision
+# tensorflow==2.16.1  # Pour deep learning avancé
+# torch==2.3.0  # Alternative PyTorch
+
+# Development
+pytest==8.2.0
+black==24.4.2
+flake8==7.0.0
+mypy==1.10.0
+
+# Monitoring
+tqdm==4.66.4
