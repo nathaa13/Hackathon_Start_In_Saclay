@@ -1,4 +1,4 @@
-# 🚌 Symone AI Platform - Hackathon Environnement × IA 2026
+# 🚌 Symone AI Platform - Hackathon Environnement × IA 2026 
 
 > Système intelligent de gestion et optimisation pour le transport écologique nouvelle génération
 
@@ -19,8 +19,6 @@
 - [Configuration](#-configuration)
 - [Workflows N8N](#-workflows-n8n)
 - [Données](#-données)
-- [Performance](#-performance)
-- [Contribution](#-contribution)
 
 ---
 
@@ -427,33 +425,6 @@ date,route,bookings,distance_km,co2_saved_kg,revenue_euros,capacity_used_percent
 - `bookings`: int (variable cible)
 - `route`: str (optionnel)
 
----
-
-## 🚀 Performance
-
-### Benchmarks
-
-**Prédictions ML** (14 jours, 1 route):
-- Random Forest: ~0.5s | R² = 0.80
-- XGBoost: ~0.8s | R² = 0.87
-- Gradient Boosting: ~0.7s | R² = 0.83
-
-**RAG System:**
-- Query temps: ~2-3s
-- Précision: Dépend de la qualité des embeddings
-
-**Multi-Agents:**
-- Décision complète: ~5-8s
-- Peut être parallélisé
-
-### Optimisations Recommandées
-
-Pour production:
-1. **Caching**: Redis pour résultats RAG
-2. **Batch Processing**: Prédictions groupées
-3. **Model Serving**: FastAPI/TensorFlow Serving
-4. **GPU**: Pour modèles lourds
-5. **Async**: Agents en parallèle
 
 ---
 
@@ -509,68 +480,6 @@ black .
 flake8 .
 mypy .
 ```
-
----
-
-## 📈 Améliorations Futures
-
-### Court Terme
-- [ ] Intégration données météo (impact demande)
-- [ ] API REST complète
-- [ ] Tests unitaires complets
-- [ ] CI/CD pipeline
-
-### Moyen Terme
-- [ ] Deep Learning (LSTM) pour séries temporelles
-- [ ] Reinforcement Learning pour optimisation dynamique
-- [ ] NLP avancé pour analyse feedbacks clients
-- [ ] Mobile app
-
-### Long Terme
-- [ ] Digital Twin de la flotte Symone
-- [ ] Optimisation quantique (routes complexes)
-- [ ] Blockchain pour traçabilité CO2
-- [ ] Expansion internationale
-
----
-
-## 🤝 Contribution
-
-Contributions bienvenues! Voir [CONTRIBUTING.md](CONTRIBUTING.md)
-
-**Guidelines:**
-1. Fork le projet
-2. Créer une branche (`git checkout -b feature/AmazingFeature`)
-3. Commit (`git commit -m 'Add AmazingFeature'`)
-4. Push (`git push origin feature/AmazingFeature`)
-5. Ouvrir une Pull Request
-
----
-
-## 📝 License
-
-MIT License - voir [LICENSE](LICENSE)
-
----
-
-## 👥 Équipe
-
-Développé avec ❤️ pour le **Hackathon Environnement × IA 2026**
-
-**Contact:**
-- 📧 Email: contact@symone.fr
-- 🌐 Web: https://symone.fr
-- 💬 Slack: symone-ai.slack.com
-
----
-
-## 🙏 Remerciements
-
-- **Symone** pour le partenariat
-- **Anthropic** / **OpenAI** / **Google** pour les LLMs
-- **LangChain** pour le framework
-- **Streamlit** pour l'interface
-- **Communauté Open Source**
 
 ---
 
