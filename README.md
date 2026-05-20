@@ -5,7 +5,6 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.34-red.svg)](https://streamlit.io/)
 [![LangChain](https://img.shields.io/badge/LangChain-0.1-green.svg)](https://langchain.com/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
 
@@ -29,12 +28,6 @@
 ### Qu'est-ce que Symone?
 
 Symone propose un service **unique au monde** : transportez votre véhicule (voiture ou moto) sur l'autoroute **sans le conduire**, dans un autocar 2 niveaux fonctionnant au **BioGNV**.
-
-**Avantages:**
-- 🌱 **75% de réduction des émissions CO2** vs voiture individuelle
-- 🚗 **Vous gardez votre véhicule** à destination
-- 😴 **Arrivez reposé(e)** : travaillez, dormez ou profitez en famille
-- ⚡ **20 passagers + 10 véhicules** par Symone
 
 ---
 
@@ -124,8 +117,6 @@ ANTHROPIC_API_KEY=sk-ant-...             # Claude (optionnel)
 LANGCHAIN_TRACING_V2=false
 LANGCHAIN_API_KEY=...
 ```
-
-💡 **Recommandation:** Utilisez **Google Gemini** (gratuit) pour débuter !
 
 ---
 
